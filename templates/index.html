@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Face Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="app-header">
+            <div class="logo">
+                <i class="fa-solid fa-face-smile-beam"></i>
+            </div>
+            <h1>AI Face Detector</h1>
+            <p>Upload a photo to see if it's AI-generated or real</p>
+        </header>
+
+        <div class="detector-card">
+            <div class="upload-area" id="drop-zone">
+                <input type="file" id="file-input" accept="image/jpeg, image/png, image/jpg" hidden>
+                
+                <div class="upload-content" id="upload-content">
+                    <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                    <h3>Drag & Drop Image Here</h3>
+                    <p>or click to browse</p>
+                    <span class="file-limits">Supports JPG, PNG (Max 16MB)</span>
+                </div>
+                
+                <div class="preview-area hidden" id="preview-area">
+                    <img id="image-preview" src="" alt="Preview">
+                    <div class="change-image">
+                        <i class="fa-solid fa-arrows-rotate"></i> Change Image
+                    </div>
+                </div>
+            </div>
+
+            <button id="analyze-btn" class="analyze-btn" disabled>
+                <i class="fa-solid fa-microchip"></i> Analyze Image
+            </button>
+
+            <div class="loading-state hidden" id="loading-state">
+                <div class="spinner"></div>
+                <p>Analyzing facial features...</p>
+            </div>
+
+            <div class="result-area hidden" id="result-area">
+                <div class="result-badge" id="result-badge">
+                    <i class="fa-solid fa-circle-check" id="result-icon"></i>
+                    <h2 id="result-text">Real Face</h2>
+                </div>
+                
+                <div class="confidence-meter">
+                    <div class="confidence-header">
+                        <span>AI Confidence</span>
+                        <span id="confidence-value">98.5%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DeepFace Floater</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Roboto, Arial; margin:0; padding:12px; background:#0b1220; color:#e6eef8; }
+      .container { display:flex; flex-direction:row; align-items:center; gap:12px; }
+      .left { flex:1; }
+      h1 { font-size:14px; margin:0 0 6px 0; color:#60a5fa; }
+      button { padding:10px 14px; border-radius:6px; border:0; cursor:pointer; font-weight:600; }
+      #scanBtn { background:#06b6d4; color:#042f33; }
+      #result { margin-top:8px; font-size:13px; }
+      .small { font-size:12px; color:#94a3b8; }
+      footer { margin-top:10px; font-size:11px; color:#94a3b8; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left">
+        <h1>DeepFace Floater</h1>
+        <div class="small">Floating window — always on top</div>
+        <div id="result">Status: idle</div>
+      </div>
+      <div>
+        <button id="scanBtn">Scan Page</button>
+      </div>
+    </div>
+
+    <footer>Made by Team Alpha</footer>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

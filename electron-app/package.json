@@ -1,0 +1,17 @@
+{
+  "name": "deepface-floater",
+  "version": "1.0.0",
+  "description": "Floating DeepFace Detector demo — simulate scan",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Team Alpha",
+  "license": "MIT",
+  "dependencies": {
+    "@tensorflow/tfjs-node": "^4.10.0"
+  },
+  "devDependencies": {
+    "electron": "^25.0.0"
+  }
+}
